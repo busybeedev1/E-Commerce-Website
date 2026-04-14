@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: o;
+    box-sizing: border-box;
+}
+
+.header-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: beige;
+    color: black;
+    min-height: 70px;
+    width: 100%;
+}
+
+.nav-links {
+    display: flex;
+    flex-direction: row;
+    list-style-type: none;
+    gap: 5rem;
+    /* font-size: 1.25rem; */
+}
+
+.nav-links a {
+    text-decoration: none;
+    /* list-style: none; */
+    font-family: "Poppins", sans-serif;
+    color: black;
+    /* font-size: 1.1rem; */
+}
+
+.nav-links a:hover {
+    background-color: black;
+    /* margin: 0.5rem 1rem; */
+    padding: .8rem 1rem;
+    color: beige;
+    transition: all 0.15s ease-in-out;
+    border-radius: 7px;
+}
+
+.logo {
+    display: flex;
+    flex-direction: row;
+}
+
+.logo-icon {
+    font-size: 1.5rem;
+}
+
+.logo h1 {
+    font-size: 2.2rem;
+    margin-left: 1.5rem;
+    font-family: "Poppins", sans-serif;
+}
+
+.cart-icon {
+    margin-right: 3rem;
+    font-size: 1.2rem;
+}

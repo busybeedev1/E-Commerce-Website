@@ -1,0 +1,59 @@
+.main-hero-section {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('../assets/hero-banner.jpg');
+    background-position: center;
+    background-size: cover;
+    height: 90vh;
+    width: 100%;
+}
+
+.hero-text {
+    display: flex;
+    flex-direction: column;
+    height: 80vh;
+    align-items: first baseline;
+    justify-content: center;
+    font-size: 2rem;
+    padding-left: 2rem;
+    gap: 1rem;
+    color: beige;
+}
+
+.hero-text h1 {
+    font-size: 5rem;
+
+}
+
+#lorem {
+    font-size: 1.5rem;
+}
+
+.hero-btn {
+    cursor: pointer;
+    padding: 0.5rem;
+    background-color: beige;
+    color: black;
+    margin: 0;
+    outline: 2px;
+    border: 1px solid beige;
+    font-size: 1rem;
+    font-weight: 30px;
+    border-radius: 8px;
+    transition: 0.3s ease-in-out; 
+}
+
+.hero-btn:hover {
+    /* padding: 1rem; */
+    border: 1px solid beige;
+    background-color: black;
+    color: beige;
+    font-size: 1.1rem;
+}
+
+
+
+
+
+
+
+
+
